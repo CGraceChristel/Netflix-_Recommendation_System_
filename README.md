@@ -122,7 +122,7 @@ pip install -r requirements.txt
 ### 4. Run the Streamlit application
 
 ```bash
-[streamlit run app.py](https://netflix-recommendationsystem.streamlit.app/)
+streamlit run app.py
 ```
 
 The application will open in your browser.
@@ -145,8 +145,7 @@ Dataset attributes include:
 - Listed In (Genres)
 - Description
 
-The dataset represents an earlier snapshot of Netflix's catalogue and does not contain all currently available titles.
-
+The dataset represents an earlier snapshot of Netflix's catalogue and does not contain all currently available titles. It has contents added till 2021.
 Dataset source: [Netflix Movies and TV Shows – Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
 
 ## 🔮 Future Enhancements
