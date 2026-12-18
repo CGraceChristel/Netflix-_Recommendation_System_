@@ -143,3 +143,11 @@ df.to_csv(
 )
 
 print("Cleaned dataset saved successfully!")
+
+# Check rows where date conversion failed
+invalid_dates = df[df["date_added"].isna()]
+
+print("Number of invalid or missing dates:", len(invalid_dates))
+
+print("\nAffected records:")
+print(invalid_dates[["show_id", "title", "date_added"]].head(20))
